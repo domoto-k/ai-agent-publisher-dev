@@ -1,0 +1,22 @@
+# 環境・秘密情報
+.env
+config.yaml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# データ
+data/drafts/
+data/history/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
